@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 35px;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.js-add-grid {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding: 22px;
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    max-width: 850px;
+    margin: 0 auto 25px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.js-name-input,
+.js-date-input,
+.js-time-input {
+    font-size: 14px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 12px 16px;
+    border: 1.5px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    width: 100%;
+    min-width: 0;
+    outline: none;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    transition: all 0.25s ease;
+}
+
+.js-name-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.js-add-button,
+.js-delete-button,
+.js-edit-button {
+    border: none;
+    border-radius: 14px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+    letter-spacing: 0.5px;
+}
+
+.js-add-button {
+    background: linear-gradient(135deg, #2ecc71, #1aa355);
+    box-shadow: 0 4px 15px rgba(46, 204, 113, 0.4);
+}
+
+.js-delete-button {
+    background: linear-gradient(135deg, #ff5f6d, #c0392b);
+    box-shadow: 0 4px 15px rgba(255, 95, 109, 0.4);
+}
+
+.js-edit-button {
+    background: linear-gradient(135deg, #4facfe, #2980b9);
+    box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);
+}
+
+.js-add-button:hover {
+    background: linear-gradient(to right, #27ae60, #219150);
+}
+
+.js-delete-button:hover {
+    background: linear-gradient(to right, #e74c3c, #c0392b);
+}
+
+.js-edit-button:hover {
+    background: linear-gradient(to right, #3498db, #2980b9);
+}
+.js-add-button:active,
+.js-delete-button:active,
+.js-edit-button:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: none;
+}
+
+.small-container {
+    background: linear-gradient(135deg, #2ecc71, #1aa355);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    padding: 16px 20px;
+    margin: 10px auto;
+    max-width: 850px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 20px rgba(46, 204, 113, 0.3);
+    transition: all 0.25s ease;
+}
+
+.task-text {
+    flex: 1;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    word-break: break-word;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.task-date,
+.task-time {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 13px;
+    white-space: nowrap;
+    background: rgba(0, 0, 0, 0.15);
+    padding: 4px 10px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.js-add-button img,
+.js-delete-button img,
+.js-edit-button img {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+@media (max-width: 700px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .js-add-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .small-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .js-add-button,
+    .js-delete-button,
+    .js-edit-button {
+        width: 100%;
+    }
+}
